@@ -220,17 +220,3 @@ mvn test
 * Spring Boot docs: [https://spring.io/projects/spring-boot](https://spring.io/projects/spring-boot)
 * Spring Security + JWT guides
 * Docker and Docker Compose docs
-
----
-
-## How I can help next
-
-If you want, I can:
-
-* Generate a ready-to-paste `README.md` (this document is that template) — copy it into your repo.
-* Create example `Dockerfile`, `docker-compose.yml`, and `application.properties` files tailored to your project.
-* Draft a small Postman collection or Swagger config for your existing controllers.
-
----
-
-*Created to help you make this project interview-ready. Copy the content into your repository's `README.md` and tell me if you want me to produce the Dockerfile / sample config files next.*
