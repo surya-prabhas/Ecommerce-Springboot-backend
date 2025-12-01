@@ -1,9 +1,5 @@
 # Ecommerce Spring Boot Backend
 
-> Enhanced README template tailored for your repository: `Ecommerce-Springboot-backend`.
-
----
-
 ## Short description
 
 A Spring Boot based backend for an e-commerce application demonstrating RESTful APIs, data persistence with MySQL, layered architecture (Controller → Service → Repository), and common e-commerce features such as product management, shopping cart, orders, and user authentication. This project is intended to be a portfolio-ready backend that can be extended into a full-stack application.
